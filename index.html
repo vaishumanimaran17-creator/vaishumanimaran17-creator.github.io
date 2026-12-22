@@ -4,6 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Vaishali M. | Data Science Portfolio</title>
 
 <style>
@@ -20,6 +21,8 @@ body {
     color: #e5e7eb;
     line-height: 1.7;
 }
+
+/* NAVIGATION */
 
 nav {
     display: flex;
@@ -55,16 +58,25 @@ nav a:hover {
     color: #60a5fa;
 }
 
+/* GENERAL SECTIONS */
+
 section {
     padding: 85px 10%;
 }
 
+/* HOME SECTION */
+
 .hero {
     min-height: 85vh;
     display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
 }
 
 .tag {
@@ -97,6 +109,21 @@ section {
     font-size: 17px;
 }
 
+/* PROFILE PHOTO */
+
+.hero-photo {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 5px solid #60a5fa;
+    box-shadow: 0 0 25px rgba(96, 165, 250, 0.3);
+    flex-shrink: 0;
+}
+
+/* BUTTONS */
+
 .buttons {
     display: flex;
     gap: 15px;
@@ -113,11 +140,17 @@ section {
     font-weight: 600;
 }
 
+.btn:hover {
+    background: #1d4ed8;
+}
+
 .btn.outline {
     background: transparent;
     border: 1px solid #60a5fa;
     color: #60a5fa;
 }
+
+/* HEADINGS AND CONTENT */
 
 .heading {
     font-size: 34px;
@@ -130,6 +163,8 @@ section {
     color: #cbd5e1;
     font-size: 16px;
 }
+
+/* SKILLS, PROJECTS AND EDUCATION */
 
 .skills, .projects, .education {
     display: grid;
@@ -170,17 +205,18 @@ section {
     font-size: 14px;
 }
 
-.project-link {
-    display: inline-block;
-    margin-top: 15px;
-    color: #60a5fa;
-    text-decoration: none;
-}
+/* CONTACT */
 
 .contact a {
     color: #60a5fa;
     text-decoration: none;
 }
+
+.contact a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
 
 footer {
     text-align: center;
@@ -190,7 +226,10 @@ footer {
     border-top: 1px solid #263449;
 }
 
+/* MOBILE RESPONSIVE DESIGN */
+
 @media(max-width: 700px) {
+
     nav {
         flex-direction: column;
         gap: 12px;
@@ -205,14 +244,41 @@ footer {
     section {
         padding: 60px 7%;
     }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        justify-content: center;
+        gap: 30px;
+    }
+
+    .hero-photo {
+        width: 220px;
+        height: 220px;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .buttons {
+        justify-content: center;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
 }
 </style>
 </head>
 
 <body>
 
+<!-- NAVIGATION -->
+
 <nav>
     <div class="logo">Portfolio.</div>
+
     <ul>
         <li><a href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
@@ -223,28 +289,53 @@ footer {
     </ul>
 </nav>
 
+<!-- HOME SECTION -->
+
 <section class="hero" id="home">
-    <div class="tag">WELCOME TO MY PORTFOLIO</div>
-    <h1>Hello, I'm <span>Vaishali M.</span></h1>
-    <h2>Data Science Student | Aspiring Data Scientist | Data Analyst</h2>
-    <p>
-        I am a final-year Integrated MSc Data Science student
-        at Amrita Vishwa Vidyapeetham, passionate about
-        transforming data into meaningful insights and
-        building intelligent solutions. Skilled in Python,
-        SQL, Machine Learning, Statistics and database
-        management, I enjoy solving real-world problems
-        through analytical thinking, research and technology.
-    </p>
-    <div class="buttons">
-        <a href="#projects" class="btn">Explore My Work</a>
-        <a href="#contact" class="btn outline">Get In Touch</a>
+
+    <div class="hero-content">
+
+        <div class="tag">WELCOME TO MY PORTFOLIO</div>
+
+        <h1>Hello, I'm <span>Vaishali M.</span></h1>
+
+        <h2>
+            Data Science Student | Aspiring Data Scientist | Data Analyst
+        </h2>
+
+        <p>
+            I am a final-year Integrated MSc Data Science student
+            at Amrita Vishwa Vidyapeetham, passionate about
+            transforming data into meaningful insights and
+            building intelligent solutions. Skilled in Python,
+            SQL, Machine Learning, Statistics and database
+            management, I enjoy solving real-world problems
+            through analytical thinking, research and technology.
+        </p>
+
+        <div class="buttons">
+            <a href="#projects" class="btn">Explore My Work</a>
+            <a href="#contact" class="btn outline">Get In Touch</a>
+        </div>
+
     </div>
+
+    <img
+        src="WhatsApp Image 2026-12-13 at 2.13.18 PM (1).jpeg"
+        alt="Vaishali's profile photo"
+        class="hero-photo"
+    >
+
 </section>
 
+<!-- ABOUT SECTION -->
+
 <section id="about">
+
     <h2 class="heading">About Me</h2>
+
     <div class="content">
+
         <p>
             I am currently pursuing an Integrated MSc in Data
             Science at Amrita Vishwa Vidyapeetham. My academic
@@ -252,7 +343,9 @@ footer {
             in programming, statistical analysis, machine
             learning and database technologies.
         </p>
+
         <br>
+
         <p>
             I enjoy working with data, exploring new
             technologies and developing practical solutions.
@@ -260,13 +353,19 @@ footer {
             Artificial Intelligence, Machine Learning and
             software development.
         </p>
+
     </div>
+
 </section>
 
+<!-- SKILLS SECTION -->
+
 <section id="skills">
+
     <h2 class="heading">Technical Skills</h2>
 
     <div class="skills">
+
         <div class="card">
             <h3>Programming</h3>
             <span class="skill">Python</span>
@@ -295,76 +394,118 @@ footer {
             <span class="skill">Jupyter Notebook</span>
             <span class="skill">GitHub</span>
         </div>
+
     </div>
+
 </section>
 
+<!-- PROJECTS SECTION -->
+
 <section id="projects">
+
     <h2 class="heading">Featured Projects</h2>
 
     <div class="projects">
+
         <div class="card">
+
             <h3>NLP-Based Spam Detection</h3>
+
             <p>
                 Developed a machine learning text
                 classification system to distinguish
                 spam messages from legitimate messages
                 using NLP techniques and model evaluation.
             </p>
+
         </div>
 
         <div class="card">
+
             <h3>Hospital Database CRUD System</h3>
+
             <p>
                 Implemented Create, Read, Update and
                 Delete operations using PostgreSQL,
                 MongoDB and AWS DynamoDB.
             </p>
+
         </div>
 
         <div class="card">
+
             <h3>Distributed Task Scheduler</h3>
+
             <p>
                 Exploring autonomous task scheduling,
                 distributed computing and resource
                 orchestration for efficient task execution.
             </p>
+
         </div>
+
     </div>
+
 </section>
 
+<!-- EDUCATION SECTION -->
+
 <section id="education">
+
     <h2 class="heading">Education</h2>
 
     <div class="education">
+
         <div class="card">
+
             <h3>Integrated MSc – Data Science</h3>
+
             <p>Amrita Vishwa Vidyapeetham</p>
             <p>CGPA: 8.2</p>
             <p>Final Year</p>
+
         </div>
+
     </div>
+
 </section>
 
+<!-- CONTACT SECTION -->
+
 <section id="contact" class="contact">
+
     <h2 class="heading">Let's Connect</h2>
+
     <div class="content">
+
         <p>
             I am interested in exploring opportunities
             in Data Science, Data Analytics, Machine
             Learning and Software Development.
         </p>
+
         <br>
-        <p>GitHub:
+
+        <p>
+            GitHub:
             <a href="https://github.com/vaishumanimaran17-creator"
-               target="_blank">View My GitHub</a>
+               target="_blank" rel="noopener noreferrer">
+               View My GitHub
+            </a>
         </p>
+
         <p>Email: Add your email address here</p>
+
         <p>LinkedIn: Add your LinkedIn profile here</p>
+
     </div>
+
 </section>
 
+<!-- FOOTER -->
+
 <footer>
-    © 2026 Vaishali M | Data Science Portfolio
+    © 2026 Vaishali M. | Data Science Portfolio
 </footer>
 
 </body>
