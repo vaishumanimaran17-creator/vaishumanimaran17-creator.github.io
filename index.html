@@ -1,0 +1,371 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Name | Data Science Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #0b1120;
+    color: #e5e7eb;
+    line-height: 1.7;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background: #111827;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #263449;
+}
+
+.logo {
+    color: #60a5fa;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav a {
+    color: #d1d5db;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #60a5fa;
+}
+
+section {
+    padding: 85px 10%;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.tag {
+    color: #60a5fa;
+    letter-spacing: 2px;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #60a5fa;
+}
+
+.hero h2 {
+    color: #9ca3af;
+    font-size: 23px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 700px;
+    color: #b8c2d1;
+    font-size: 17px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 12px 24px;
+    border-radius: 7px;
+    text-decoration: none;
+    background: #2563eb;
+    color: white;
+    font-weight: 600;
+}
+
+.btn.outline {
+    background: transparent;
+    border: 1px solid #60a5fa;
+    color: #60a5fa;
+}
+
+.heading {
+    font-size: 34px;
+    color: #60a5fa;
+    margin-bottom: 30px;
+}
+
+.content {
+    max-width: 900px;
+    color: #cbd5e1;
+    font-size: 16px;
+}
+
+.skills, .projects, .education {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #151f32;
+    border: 1px solid #263449;
+    border-radius: 12px;
+    padding: 25px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #60a5fa;
+}
+
+.card h3 {
+    color: #60a5fa;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #b8c2d1;
+    font-size: 14px;
+}
+
+.skill {
+    display: inline-block;
+    background: #1e3a5f;
+    color: #bfdbfe;
+    padding: 7px 14px;
+    border-radius: 5px;
+    margin: 6px;
+    font-size: 14px;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #60a5fa;
+    text-decoration: none;
+}
+
+.contact a {
+    color: #60a5fa;
+    text-decoration: none;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #111827;
+    color: #9ca3af;
+    border-top: 1px solid #263449;
+}
+
+@media(max-width: 700px) {
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    section {
+        padding: 60px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Portfolio.</div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="hero" id="home">
+    <div class="tag">WELCOME TO MY PORTFOLIO</div>
+    <h1>Hello, I'm <span>Your Name</span></h1>
+    <h2>Data Science Student | Aspiring Data Scientist</h2>
+    <p>
+        I am a final-year Integrated MSc Data Science student
+        at Amrita Vishwa Vidyapeetham, passionate about
+        transforming data into meaningful insights and
+        building intelligent solutions. Skilled in Python,
+        SQL, Machine Learning, Statistics and database
+        management, I enjoy solving real-world problems
+        through analytical thinking, research and technology.
+    </p>
+    <div class="buttons">
+        <a href="#projects" class="btn">Explore My Work</a>
+        <a href="#contact" class="btn outline">Get In Touch</a>
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="heading">About Me</h2>
+    <div class="content">
+        <p>
+            I am currently pursuing an Integrated MSc in Data
+            Science at Amrita Vishwa Vidyapeetham. My academic
+            journey has helped me develop a strong foundation
+            in programming, statistical analysis, machine
+            learning and database technologies.
+        </p>
+        <br>
+        <p>
+            I enjoy working with data, exploring new
+            technologies and developing practical solutions.
+            I am particularly interested in Data Analytics,
+            Artificial Intelligence, Machine Learning and
+            software development.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="heading">Technical Skills</h2>
+
+    <div class="skills">
+        <div class="card">
+            <h3>Programming</h3>
+            <span class="skill">Python</span>
+            <span class="skill">SQL</span>
+        </div>
+
+        <div class="card">
+            <h3>Data Science</h3>
+            <span class="skill">Machine Learning</span>
+            <span class="skill">Statistics</span>
+            <span class="skill">Data Analysis</span>
+            <span class="skill">NLP</span>
+        </div>
+
+        <div class="card">
+            <h3>Databases</h3>
+            <span class="skill">PostgreSQL</span>
+            <span class="skill">MongoDB</span>
+            <span class="skill">AWS DynamoDB</span>
+        </div>
+
+        <div class="card">
+            <h3>Tools</h3>
+            <span class="skill">Excel</span>
+            <span class="skill">Google Colab</span>
+            <span class="skill">Jupyter Notebook</span>
+            <span class="skill">GitHub</span>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="heading">Featured Projects</h2>
+
+    <div class="projects">
+        <div class="card">
+            <h3>NLP-Based Spam Detection</h3>
+            <p>
+                Developed a machine learning text
+                classification system to distinguish
+                spam messages from legitimate messages
+                using NLP techniques and model evaluation.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Hospital Database CRUD System</h3>
+            <p>
+                Implemented Create, Read, Update and
+                Delete operations using PostgreSQL,
+                MongoDB and AWS DynamoDB.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Distributed Task Scheduler</h3>
+            <p>
+                Exploring autonomous task scheduling,
+                distributed computing and resource
+                orchestration for efficient task execution.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="heading">Education</h2>
+
+    <div class="education">
+        <div class="card">
+            <h3>Integrated MSc – Data Science</h3>
+            <p>Amrita Vishwa Vidyapeetham</p>
+            <p>CGPA: 8.2</p>
+            <p>Final Year</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="heading">Let's Connect</h2>
+    <div class="content">
+        <p>
+            I am interested in exploring opportunities
+            in Data Science, Data Analytics, Machine
+            Learning and Software Development.
+        </p>
+        <br>
+        <p>GitHub:
+            <a href="https://github.com/vaishumanimaran17-creator"
+               target="_blank">View My GitHub</a>
+        </p>
+        <p>Email: Add your email address here</p>
+        <p>LinkedIn: Add your LinkedIn profile here</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Your Name | Data Science Portfolio
+</footer>
+
+</body>
+</html>
